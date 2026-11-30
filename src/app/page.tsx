@@ -1,10 +1,5 @@
 const headline = "WEBSITE IS DOWN COZ OF FOUNDER";
 
-const lines = [
-  "The website is down due to Founder problem",
-  "Because founder didnt gave me the money so yaah",
-];
-
 export default function HomePage() {
   return (
     <main
@@ -14,7 +9,6 @@ export default function HomePage() {
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",
-        gap: "1.5rem",
         padding: "2rem",
         textAlign: "center",
         backgroundColor: "#020617",
@@ -34,20 +28,6 @@ export default function HomePage() {
       >
         {headline}
       </h1>
-      <div
-        style={{
-          display: "grid",
-          gap: "0.75rem",
-          fontSize: "clamp(1rem, 3vw, 1.25rem)",
-          lineHeight: 1.6,
-        }}
-      >
-        {lines.map((line) => (
-          <p key={line} style={{ margin: 0 }}>
-            {line}
-          </p>
-        ))}
-      </div>
     </main>
   );
 }
